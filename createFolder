@@ -1,0 +1,5 @@
+@echo off
+set /p Name=enter the folder name: 
+set /p Path=enter the path: 
+mkdir "%path%\%Name%"
+exit
